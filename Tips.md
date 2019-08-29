@@ -21,9 +21,6 @@ Para manejar estas variables existen varias alternativas:
 
 [`direnv`](https://github.com/direnv/direnv) es una herramienta de consola que en el cambio de directorio busca la presencia de un archivo `.envrc`, en caso de existir lo ejecuta y carga en una sub-consola bash, la que contendrá en nuestro caso las variables de entorno.
 
-[Revisa el siguiente video como ejemplo de su funcionamiento:
-![Video direnv](https://i.imgur.com/kdUqfU6.png)](https://vid.me/NFkeL)
-
 ### dotenv
 
 > Dotenv is a zero-dependency module that loads environment variables from a `.env` file into [`process.env`](https://nodejs.org/docs/latest/api/process.html#process_process_env). Storing configuration in the environment separate from code is based on [The Twelve-Factor App](http://12factor.net/config) methodology. ([motdotla/dotenv](https://github.com/motdotla/dotenv))
