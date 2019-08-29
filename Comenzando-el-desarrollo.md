@@ -77,12 +77,18 @@ Y la aplicación quedará corriendo en el puerto 3000, así que puedes accederla
 Para desarrollo es muy útil que la aplicación que estás ejecutando se de cuenta cuando modificas archivos y no tengas que terminar y comenzar el servidor con cada cambio que hagas. Para ello está instalado `nodemon` como dependencia de desarrollo (`devDependencies`). Puedes correr la aplicación con monitoreo de cambios de archivos ejecutando
 
 ```sh
-nodemon
+yarn dev
 ```
 
 ## Creando un primer modelo
 
 Tu aplicación tendrá muchos [modelos](http://docs.sequelizejs.com/manual/tutorial/models-definition.html), con diferentes [asociaciones](http://docs.sequelizejs.com/manual/tutorial/associations.html) entre sí (1-1, 1-N, N-1, N-N). Así que vamos a crear el primero de ellos.
+
+```sh
+yo @iic2513/template:model ong name:string,logo:string,email:string --create
+```
+
+_forma_ _alternativa_:
 
 Un _package_ que viene en el _template_ y que nos ayudará en esta tarea es [`sequelize-cli`](https://github.com/sequelize/cli). Nos permitirá crear un archivo de modelo y la migración necesaria para crear la tabla correspondiente a este modelo. El comando es el siguiente:
 
@@ -99,6 +105,12 @@ Luego veremos un archivo `src/models/ong.js` y `src/migrations/<timestamp>-creat
 Y ¡listo! Ahora podemos empezar a usar el modelo en nuestra aplicación.
 
 Aunque... la tabla ongs recién creada no tiene ningún dato. Podemos arreglar eso, al menos en desarrollo, creando una _seed_.
+
+```sh
+yo @iic2513/template:seed add-ongs --create
+```
+
+_forma_ _alternativa_:
 
 ```sh
 ./node_modules/.bin/sequelize seed:create --name add-ongs
