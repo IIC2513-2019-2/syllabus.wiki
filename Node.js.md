@@ -1,6 +1,6 @@
 # Node.js
 
-La versión de Node.js que usaremos este semestre es la 10.9.x (10.9.0 en el momento de escribir esta guía).
+La versión de Node.js que usaremos este semestre es la 10.15.x (10.15.0 en el momento de escribir esta guía).
 
 ## Instalación
 
