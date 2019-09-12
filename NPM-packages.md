@@ -13,6 +13,7 @@
 - [sequelize-cli](https://github.com/sequelize/cli)
 - [day.js](https://github.com/iamkun/dayjs)
 - [d3.js](https://d3js.org/)
+- [FakerJS](https://github.com/marak/Faker.js/)
 
 # No permitidos
 
